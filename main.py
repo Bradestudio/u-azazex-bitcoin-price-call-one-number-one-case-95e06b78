@@ -4,7 +4,8 @@
 Writes one short BTC/USD forecast for 21:00 WIB, 5 December 2026 to
 entry.txt. Stdlib only, deterministic, no network, no clock, no local
 imports. The output is the literal forecast below, written with no
-trailing newline.
+trailing newline. The 234-character forecast names one price plus its
+invalidation, inside the 280-character gate.
 
 Forecast basis (checked 4 Dec 2026 ~10:05 WIB): BTC crashed ~14% on
 3 Dec on quantum-encryption fears to a $50,730 low, then bounced back
